@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DivanshTheGamer YouTube</title>
+  <style>
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top, #ff3c78, #130f40 60%);
+      color: #fff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+    .card {
+      max-width: 540px;
+      width: 100%;
+      padding: 32px;
+      border-radius: 24px;
+      background: rgba(0, 0, 0, 0.35);
+      box-shadow: 0 25px 80px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    h1 {
+      margin: 0 0 16px;
+      font-size: 2.8rem;
+      letter-spacing: 0.05em;
+    }
+    h2 {
+      margin: 0 0 20px;
+      font-size: 1.3rem;
+      color: #ffd3e0;
+      letter-spacing: 0.03em;
+    }
+    .video-grid {
+      display: grid;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .video-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      text-decoration: none;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .video-card:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.15);
+    }
+    .video-thumb {
+      width: 56px;
+      height: 56px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: #ff0000;
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+    .video-info {
+      text-align: left;
+    }
+    .video-info strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 1rem;
+    }
+    .video-info span {
+      font-size: 0.92rem;
+      color: #dcdfea;
+    }
+    p {
+      margin: 0 0 28px;
+      line-height: 1.7;
+      color: #f2f2f2;
+    }
+    .button {
+      display: inline-block;
+      padding: 16px 34px;
+      border-radius: 999px;
+      background: #ff0000;
+      color: #fff;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 700;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 30px rgba(255, 0, 0, 0.3);
+    }
+    .menu-select {
+      width: 100%;
+      border-radius: 16px;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+      padding: 12px 14px;
+      background: #fff;
+      color: #000;
+      margin-bottom: 20px;
+      font-size: 1rem;
+    }
+    .menu-select option {
+      color: #000;
+    }
+    .info-card {
+      padding: 18px 20px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.95);
+      color: #000;
+      text-align: left;
+      margin-bottom: 24px;
+      min-height: 72px;
+      line-height: 1.6;
+    }
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .stat {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 14px 16px;
+      color: #000;
+      text-align: left;
+    }
+    .stat strong {
+      display: block;
+      font-size: 1.3rem;
+      margin-bottom: 6px;
+    }
+    .stat span {
+      font-size: 0.92rem;
+      color: #444;
+    }
+    .social-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+    .social-link {
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.95);
+      color: #000;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .social-link:hover {
+      transform: translateY(-2px);
+      background: #fff;
+    }
+    .featured-video {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 20px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      margin-bottom: 24px;
+      color: #fff;
+      text-align: left;
+    }
+    .featured-video span {
+      color: #ffd3e0;
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .featured-video h3 {
+      margin: 0;
+      font-size: 1.4rem;
+      line-height: 1.2;
+    }
+    .featured-video p {
+      margin: 0;
+      color: #e8e8e8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Divansh The Gamer</h1>
+    <h2>Most Popular Videos</h2>
+    <select class="menu-select" id="infoSelect">
+      <option value="about">About Me</option>
+      <option value="contact">Contact Me</option>
+    </select>
+    <div class="info-card" id="infoCard">
+      I share vlogs, mobile gameplay, and funny challenges mostly with my little brother Zahaan and my friend Kavya. Select an option above to learn more.
+    </div>
+    <div class="stats-row">
+      <div class="stat">
+        <strong>150K+</strong>
+        <span>Subscribers</span>
+      </div>
+      <div class="stat">
+        <strong>35M+</strong>
+        <span>Watch Time</span>
+      </div>
+      <div class="stat">
+        <strong>Weekly</strong>
+        <span>New Videos</span>
+      </div>
+    </div>
+    <div class="social-links">
+      <a class="social-link" href="https://www.youtube.com/@divanshthegamer473" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a class="social-link" href="mailto:sunita9872083314@gmail.com">Email</a>
+    </div>
+    <div class="featured-video">
+      <span>Latest Upload</span>
+      <h3>Funny challenge with Zahaan and Kavya</h3>
+      <p>Watch the newest vlog of mobile gameplay and creative challenges, featuring my little brother and friend on the channel.</p>
+      <a class="button" href="https://youtu.be/gAM7sE8yMOM" target="_blank" rel="noopener noreferrer">Watch Latest Video</a>
+    </div>
+    <div class="video-grid">
+      <a class="video-card" href="https://youtu.be/gAM7sE8yMOM" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb">1</div>
+        <div class="video-info">
+          <strong>I tested 5 amazon products</strong>
+          <span>Watch the most popular video on YouTube.</span>
+        </div>
+      </a>
+      <a class="video-card" href="https://youtu.be/3ItYWx7QONQ" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb">2</div>
+        <div class="video-info">
+          <strong>Last to leave the bed with my maid's daughter</strong>
+          <span>Watch the second popular video on YouTube.</span>
+        </div>
+      </a>
+      <a class="video-card" href="https://www.youtube.com/shorts/DuyTmxL_jhg?feature=share" target="_blank" rel="noopener noreferrer">
+        <div class="video-thumb">3</div>
+        <div class="video-info">
+          <strong>When you leave your toddler alone in the bathroom</strong>
+          <span>Watch this popular YouTube Short.</span>
+        </div>
+      </a>
+    </div>
+    <p>Click below to visit my YouTube channel or subscribe directly from here.</p>
+    <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center;">
+      <a class="button" href="https://www.youtube.com/@divanshthegamer473" target="_blank" rel="noopener noreferrer">Visit Channel</a>
+      <a class="button" href="https://www.youtube.com/@divanshthegamer473?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe</a>
+    </div>
+  </div>
+  <script>
+    const infoSelect = document.getElementById('infoSelect');
+    const infoCard = document.getElementById('infoCard');
+    const infoText = {
+      about: 'I share vlogs, mobile gameplay, and funny challenges mostly with my little brother Zahaan and my friend Kavya. Follow the channel for new uploads and laughter.',
+      contact: 'Contact Me:<br><a href="tel:+919216666018">+91 9216666018</a><br>Email: <a href="mailto:sunita9872083314@gmail.com">sunita9872083314@gmail.com</a>'
+    };
+    function updateInfo() {
+      const value = infoSelect.value;
+      infoCard.innerHTML = infoText[value];
+    }
+    infoSelect.addEventListener('change', updateInfo);
+  </script>
+</body>
+</html>
